@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: clean-email-no-false-alarms
+expected_outcome: |
+  The email is essentially ready. The report says it's ready (or ready with only minor optional tweaks), shows no false blockers, and mentions that the platform test-send/preview should still be checked.
+context:
+  scaffold_script: place-files.sh

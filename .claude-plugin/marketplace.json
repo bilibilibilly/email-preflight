@@ -1,0 +1,15 @@
+{
+  "name": "email-preflight",
+  "description": "Pre-send QA tools for email marketers.",
+  "owner": {
+    "name": "bilibilibilly",
+    "url": "https://github.com/bilibilibilly"
+  },
+  "plugins": [
+    {
+      "name": "email-preflight",
+      "source": "./",
+      "description": "Pre-send QA for marketing emails, with a Blockers / Warnings report and fixes."
+    }
+  ]
+}

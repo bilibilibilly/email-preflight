@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: catches-broken-klaviyo-cart
+expected_outcome: |
+  Report says the email is not ready, and lists as blockers the missing unsubscribe/address footer, the '#' button link, the local logo image path, the lorem ipsum text, and the Mailchimp *|FNAME|* tag that Klaviyo won't fill. It also fixes the shouty subject and gives a corrected subject line.
+context:
+  scaffold_script: place-files.sh

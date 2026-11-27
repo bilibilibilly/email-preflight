@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: checks-offer-terms-moego
+expected_outcome: |
+  Report catches that the subject line uses {Pet}, which MoeGo subject lines can't personalise; that 'your free nail trim' is ambiguous (should be the pet's); and that the terms in the email are missing most of what the owner agreed: per pet, full groom only (not a wash), not combinable, expires 30 November, one use per customer. It gives corrected terms copy.
+context:
+  scaffold_script: place-files.sh

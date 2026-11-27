@@ -1,0 +1,10 @@
+{
+  "name": "email-preflight",
+  "version": "0.1.0",
+  "description": "Pre-send QA for marketing emails: links, unsubscribe, anti-spam law, images, preheader, subject, merge tags, fonts and offer terms, with a Blockers / Warnings report and fixes.",
+  "author": { "name": "bilibilibilly", "url": "https://github.com/bilibilibilly" },
+  "homepage": "https://github.com/bilibilibilly/email-preflight",
+  "repository": "https://github.com/bilibilibilly/email-preflight",
+  "license": "MIT",
+  "keywords": ["email", "email-marketing", "qa", "klaviyo", "mailchimp", "newsletter", "deliverability", "spam-act"]
+}
